@@ -113,7 +113,7 @@ Choisissez le mode de discrétisation que vous souhaitez.
 
 ## Représenter des catégories non-ordonnées
 
-#### Au moyen du jeu de données YY (jeu de données résultats d'élection 1er tour par département), représentez pour chaque département le candidat en tête au 1er tour de l'éléction présidentielle de 2022.
+#### Au moyen du jeu de données [suivant, relatif aux résultats du 1er tour des éléctions présidentielles de 2022 par département](data/score_elections_2022.geojson), représentez pour chaque département le candidat en tête au 1er tour de l'éléction présidentielle de 2022.
 
 *Quelle variable visuelle allez-vous utiliser?*
 
