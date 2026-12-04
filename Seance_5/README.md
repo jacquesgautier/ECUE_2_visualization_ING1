@@ -85,7 +85,6 @@ Au moyen d'un parallel coordinates chart, représentez les différentes caracté
 
 bar chart
 
-pie chart
 
 ## Visualiser une évolution
 
@@ -110,19 +109,21 @@ Représentez l'évolution du nombre de résidents étrangers à Milan, selon les
 ### Visualiser des hiérarchies
 
 dendogram
+faire les especes
 
-treemap
+treemap et sunburst
 
+faire celui là, avec la life expectency 
+https://plotly.com/python/sunburst-charts/
 
 ### Visualiser des réseaux
 
-matrix
+les miserables, à mettre en chord, en uilisant la couleur pour zoomer sur les personnage principaux
 
-sankey
+les trains, à mettre en arc, en utilisant la couleur pour les gares parisienne
+puis en matrice, avec la somme des trips
 
-chord 
-
-arc diagram
+puis le sankey, à voir
 
 
 
