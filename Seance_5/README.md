@@ -10,7 +10,6 @@ Le but de cet exercice est d'illustrer plusieurs concepts vus en cours sur la vi
 
 ## Visualiser une distribution statistique 
 
-
 ### Visualiser une distribution statistique pour un jeu de données peu conséquent
 
 Téléchargez le jeu de données [suivant](data/deputes-active.csv), relatif aux [statistiques des députés actifs de l'assemblée nationale](https://www.data.gouv.fr/datasets/deputes-actifs-de-lassemblee-nationale-informations-et-statistiques), et importez le dans rawgraphs.
@@ -47,9 +46,9 @@ Représentez les données selon le nombre de trajets par ligne (total_num_trip) 
 
 Représentez les données selon le nombre de trajets par ligne (total_num_trip) au moyen d'un violin plot. 
 
-*Quelle différence voyez-vous au niveau de la distributio des données? En lisant la description du violing plot, expliquez d'où vient cette différence. Explorez les paramètres du diagramme pour avoir une représentation plus fidèle à la distribution des données.*
+*Quelle différence voyez-vous au niveau de la distribution des données? En lisant la description du violing plot, expliquez d'où vient cette différence. Explorez les paramètres du diagramme pour avoir une représentation plus fidèle à la distribution des données.*
 
-Essayez de représenter la distribution selon le service de la ligne.
+Essayez de représenter la distribution selon que la ligne soit nationale ou internationale.
 
 ### Visualiser une distribution statistique selon différentes variables.
 
@@ -61,13 +60,17 @@ Représentez les données en fonction de la consommation de carburant et de l'ac
 
 Représentez les mêmes données au moyen d'un scatterplot (buble plot).
 
-*Arrivez-vous à identifier une corrélation? Qu'interpretez-vous?*
+*Arrivez-vous à identifier une corrélation? Si oui, pourquoi l'identifiez vous mieux, ou moins bien, que précédemment? Qu'interpretez-vous?*
 
-*Pouvez-vous identifiez où sont localisé le plus d'individus du jeu de donnée?*
+*Pouvez-vous identifiez où sont localisés le plus d'individus du jeu de donnée?*
 
 Représentez les mêmes données au moyen d'un contour plot, et en utilisant un carroyage héxagonal.
 
 *Qu'interpretez-vous?*
+
+*Selon vous, pourquoi utilise-t'on un carroyage hexagonal?*
+
+*Selon vous, quel serait l'avantage d'un carroyage à mailles carrées?*
 
 A l'aide d'un scatterplot ou d'un beeswarm plot, représentez les mêmes données, mais en y ajoutant les informations sur le poid du vehicule et son origine, au moyen de deux canaux visuels supplémentaires.
 
@@ -77,14 +80,33 @@ En utilisant les mêmes diagrammes, utilisez une juxtaposition de représentatio
 
 *Quelle variable va être représentée au travers de la juxtaposition de représentations?*
 
-Au moyen d'un parallel coordinates chart, représentez les différentes caractérisques des véhicules du jeu de données, selon leur origine.
+Au moyen d'un parallel coordinates chart, représentez les différentes caractérisques des véhicules du jeu de données, selon leur origine. Utilisez un canal visuel pour mettre en valeur une certaine variable du jeu de donnée.
+
+*Quels canaux visuels sont utilisés pour représenter l'information?*
 
 *Qu'interpretez-vous?*
 
 ### Visualiser une distribution statistique selon différentes catégories.
 
-bar chart
+Téléchargez le jeu de données [suivant](data/perc_genre_parlement.csv), relatif au nombre de parlementaires, femmes et hommes, par pays d'Europe.
 
+Représentez les données de manière à pouvoir comparer, pour chaque pays d'Europe, la proportion de femmes et d'hommes élu.e.s au parlement.
+
+*Quel diagramme allez-vous utilisez?*
+
+*Quel est le nom de l'approche vous permettant de montrer l'information pour plusieurs pays? Quelle est la limite de cette approche dans ce cas précis?*
+
+Téléchargez le jeu de données [suivant](data/us-population-state-age.csv), relatif à la population des états américains par tranche d'âge.
+
+Représentez les données de manière à pouvoir comparer la population des états américains.
+
+*Quel diagramme allez-vous utilisez?*
+
+Représentez les données de manière à pouvoir comparer la population des états américains, tout en examinant la composition de leur population par tranche d'âge.
+
+*Quel diagramme allez-vous utilisez?*
+
+*Si vous cherchiez plutôt à comparer l'effectif de chaque tranche d'âge, pour différents états américains, quelles approches utiliseriez-vous? Quelle serait la limite de cette approche dans ce cas précis*
 
 ## Visualiser une évolution
 
@@ -106,24 +128,40 @@ Représentez l'évolution du nombre de résidents étrangers à Milan, selon les
 
 *Quels diagrammes allez-vous utiliser?*
 
-### Visualiser des hiérarchies
+## Visualiser des hiérarchies
 
-dendogram
-faire les especes
+Téléchargez le jeu de données [suivant](data/oiseaux_IDF.csv), relatif aux espèces d'oiseaux en Île de France.
 
-treemap et sunburst
+Représentez la structuration des différentes classes, ordres, familles, genres, espèces, ... indépendamment de la représentativité des différentes espèces dans la région IDF.
 
-faire celui là, avec la life expectency 
-https://plotly.com/python/sunburst-charts/
+*Quel diagramme allez-vous utiliser?*
 
-### Visualiser des réseaux
+*Comment pourrait-on représenter l'effectif de chaque espèce d'oiseaux en IDF, si nous avions la donnée?*
 
-les miserables, à mettre en chord, en uilisant la couleur pour zoomer sur les personnage principaux
+Téléchargez le jeu de données [suivant](data/pop_pays.csv), relatif à la population et à l'espérance de vie, par pays et par continent.
 
-les trains, à mettre en arc, en utilisant la couleur pour les gares parisienne
-puis en matrice, avec la somme des trips
+Représentez la distribution de population, par pays et par continent. Utilisez deux approches.
 
-puis le sankey, à voir
+*Quel diagramme allez-vous utiliser?*
 
+Dans la même représentation, ajoutez l'information relative à l'espérance de vie.
 
+*Quel canal visuel allez-vous utiliser? En utilisant quel type d'échelle?*
 
+## Visualiser des réseaux
+
+Téléchargez le jeu de données [suivant](data/les_mis.csv), relatif aux relations entre personnages du roman Les Misérables de Victor Hugo.
+
+Utilisez un diagramme Chord pour représenter les représentations entre personnages. Organisez le diagramme de manière à mettre en avant les personnages avec le plus de relations. Utilisez la couleur pour mettre en valeur les personnages principaux. 
+
+Utilisez à nouveau le jeu de données [suivant](data/small_trains.csv), relatif aux lignes de train.
+
+Utilisez un arc diagram pour représenter les trajets de trains entre gares. Utilisez la couleur pour mettre en valeur les gares parisiennes.
+
+Représentez les mêmes données au moyen d'une matrice origine-destination. 
+
+*Quel canal visuel représente l'intensité des trajets entre chaque gare?*
+
+*L'utilisation d'un diagramme de Sankey vous parait-elle appropriée? Pourquoi?*
+
+*Quels autres approches aurait-on pu utiliser pour représenter ces données?*
