@@ -1,12 +1,12 @@
 # Cartes thématiques avec MAGRIT et Kepler.gl
 
-Le but de cet exercice est d'illustrer plusieurs concepts vus en cours sur la visualisation de données géospatiales, au moyen des interfaces MAGRIT et Kepler.gl, permettant de produire des représentations cartographiques sans code, ni compétences SIG.
+Le but de cet exercice est d'illustrer plusieurs concepts vus en cours sur la visualisation de données géospatiales, au moyen des interfaces MAGRIT et Kepler.gl, permettant de produire des représentations cartographiques sans code, ni compétences importantes en SIG.
 
 ## Présentation de MAGRIT
 
 [MAGRIT](https://magrit.cnrs.fr/) est une interface de cartographie, sous format web, opensource, produite par l'UAR (Unité d'Appui et de Recherche) [RIATE](https://riate.cnrs.fr/).
 
-L'objectif de l'interface est de permettre de produire facilement différents types de cartes thématiques, pouvant faire appel à différentes approches et styles, sans avoir de compétences en SIG à priori.
+L'objectif de l'interface est de permettre de produire facilement différents types de cartes thématiques, pouvant faire appel à différentes approches et styles, sans avoir de fortes compétences en SIG ou en cartographie.
 
 ![Alternative text](img/magrit_tuto.png "Exemple de création de carte sous MAGRIT")
 
@@ -21,14 +21,14 @@ La sémiologie graphique définit quatre types de données:
     - les données qualitatives nominales, décrivant différentes catégories non-ordonnées.
 
 Selon les règles de la sémiologie graphique de Bertin, la représentation graphique de ces différents types de données doit mettre en lumière différentes relations entre individus du jeu de données:
-- relation d'association: deux symboles sur la carte représentent tous deux des routes.  On peut alors utiliser une même teinte de couleur. 
-- relation de différenciation: deux symboles sur la carte représentent pour l'un une route, pour l'autre un cours d'eau. On peut alors utiliser deux teintes de couleur différentes. 
-- relation d'ordre: deux symboles sur la carte représentent pour l'un une route principale, pour l'autre une route secondaire.  On peut alors utiliser un dégradé de niveaux de gris.
-- des quantités de différentes proportions: deux symboles sur la carte représentent pour l'un une route où passent 500 voitures par jour, pour l'autre une route où passent 1000 voiture par jour, soit une deux fois plus.  On peut alors utiliser la taille des symboles. 
+- relation d'association: deux symboles sur la carte représentent tous deux des routes. On peut alors utiliser une même teinte de couleur. 
+- relation de différenciation: deux symboles sur la carte représentent, pour l'un une route, pour l'autre un cours d'eau. On peut alors utiliser deux teintes de couleur différentes. 
+- relation d'ordre: deux symboles sur la carte représentent, pour l'un une route principale, pour l'autre une route secondaire. On peut alors utiliser un dégradé de niveaux de gris.
+- relation de proportionnalité (on représente des quantités de différents ordres de grandeur): deux symboles sur la carte représentent, pour l'un une route où passent 500 voitures par jour, pour l'autre une route où passent 1000 voiture par jour, soit deux fois plus. On peut alors utiliser la taille des symboles. 
 
 ![Alternative text](img/zanin_tremolo.png "Zanin et Trémolo, 2003")
 
-La taxonomie de Munzner reconnait deux types d'attributs pouvant être représenté par des canaux visuels/des variables visuelles. Les variables visuelles sont donc classées selon qu'elles représentent une magnitude (données quantitatives ou qualitatives ordonnées, représentation d'un ordre où d'une proportion entre valeurs quantitatives) ou une identité (données qualitatives nominales, représentation d'une relation d'association ou de différenciation).
+La taxonomie de Munzner reconnait deux types d'attributs pouvant être représentés par des canaux visuels/des variables visuelles. Les variables visuelles sont donc classées selon qu'elles représentent une magnitude (données quantitatives ou qualitatives ordonnées, représentation d'un ordre ou d'une proportion entre valeurs quantitatives) ou une identité (données qualitatives nominales, représentation d'une relation d'association ou de différenciation).
 
 ![Alternative text](img/munzner.png "Munzner, 2014")
 
@@ -38,7 +38,7 @@ La taxonomie de Munzner reconnait deux types d'attributs pouvant être représen
 
 #### Au moyen du jeu de données [suivant](data/world.geojson), produisez une carte en symboles proportionnels, représentant la population mondiale selon les différents pays (POP_2023).
 
-Après avoir importer vos données au moyen de l'onglet dédié, Vous pouvez choisir parmi différentes approches pour représenter vos données en cliquant sur le symbole décrivant une cible, dans l'onglet gestion de couches.
+Après avoir importé vos données au moyen de l'onglet dédié, Vous pouvez choisir parmi différentes approches pour représenter vos données en cliquant sur le symbole décrivant une cible, dans l'onglet gestion de couches.
 
 ![Alternative text](img/magrit_interface.png "Onglet gestion de couches de MAGRIT")
 
@@ -56,7 +56,7 @@ Après avoir importer vos données au moyen de l'onglet dédié, Vous pouvez cho
 
 *Décrivez ce qui différencie les deux approches, et quels sont leurs avantages et inconvénients*
 
-## Carte choroplèthes
+## Carte choroplèthe
 
 ### Le principe
 
@@ -64,7 +64,7 @@ Une carte choroplèthe est une carte où la couleur (ou un autre figuré surfaç
 
 ![Alternative text](img/Choropleth_Map.png "Carte Choroplèthe")
 
-### Représenter des densités par de la couleur
+### Réaliser une première carte choroplèthe
 
 #### Au moyen du jeu de données précèdent, produisez une carte choroplèthe représentant la population brute par pays.
 
@@ -72,7 +72,7 @@ Une carte choroplèthe est une carte où la couleur (ou un autre figuré surfaç
 
 *Pour quel attribut, relatif à la population, pouvez-vous produire une carte choroplèthe?*
 
-*Pensez vous que l'utilisation de cercles proportionnels seraient une bonne approche pour représenter cette nouvelle variable? Pourquoi? Modifiez le typage des champs de la couche correspondante de manière à créer une carte en cercles proportionnels et tentez l'experience.*
+*Pensez vous que l'utilisation de cercles proportionnels serait une bonne approche pour représenter cette nouvelle variable? Pourquoi? Modifiez le typage des champs de la couche correspondante de manière à créer une carte en cercles proportionnels et tentez l'experience.*
 
 ### Influence de la méthode de classification
 
@@ -99,7 +99,7 @@ Choisissez le mode de discrétisation que vous souhaitez.
 
 ## Représentez des discontinuités spatiales
 
-#### Reprenez la carte sur la différents pays du Monde. En explorant les différentes approches proposées par MAGRIT, proposez une représentation du Revenu National Brut par habitant (GNI_POP_2023) qui mette en lumière les ruptures dans la distribution spatiale de cette variable. Ajoutez cette information à la carte précédente.
+#### Reprenez la carte sur les différents pays du Monde. En explorant les différentes approches proposées par MAGRIT, proposez une représentation du Revenu National Brut par habitant (GNI_POP_2023) qui mette en lumière les ruptures dans la distribution spatiale de cette variable. Ajoutez cette information à la carte précédente.
 
 *Quel canal visuel est utilisé ici?*
 
@@ -117,7 +117,7 @@ Choisissez le mode de discrétisation que vous souhaitez.
 
 *Quelle variable visuelle allez-vous utiliser?*
 
-#### Au moyen du même jeu de données, représentez pour chaque département le candidat en tête au 1er tour, et son score en % de suffrage exprimé.
+#### Au moyen du même jeu de données, représentez pour chaque département le candidat en tête au 1er tour, et son score en % de suffrages exprimés.
 
 *Quelle variable visuelle allez-vous utiliser pour chaque information? Quelles relations permettent-elles de mettre en lumière entre les individus du jeu de données?*
 
@@ -127,7 +127,7 @@ Pour chaque information, utilisez deux couches jouant chacune sur une variable v
 
 [Kepler.gl](https://kepler.gl) est une interface de géovisualisation, sous format web, opensource, produite par la société UBER.
 
-L'objectif de l'interface est de permettre de produire facilement différents types de géovisualisations, incluant des représentations animées et 3D, sans compétences informatiques. 
+L'objectif de l'interface est de permettre de produire facilement différents types de géovisualisations, incluant des représentations animées et 3D, sans avoir de forte compétences en informatique. 
 
 ![Alternative text](img/kepler.png "Interface de Kepler.gl")
 
@@ -149,7 +149,7 @@ Dans le menu de gauche, dépliez le sous-menu correspondant à la couche créée
 
 Explorez les paramètres de la nouvelle couche de manière à représenter la population de chaque commune par des cercles proportionnels.
 
-*Quel composante de la taille du symbole représente la population? En vous reférant à la classification de Munzner, cela vous parait-il la meilleure façon de procéder? Pourquoi?*
+*Quel composante de la taille du symbole représente la population? En vous reférant à la classification de Munzner, est-ce que cela vous parait la meilleure façon de procéder? Pourquoi?*
 
 ## Création de cartes en 2D+1 
 
@@ -159,7 +159,7 @@ Dans le menu à droite, modifiez le mode de vue pour choisir une carte 3D.
 
 ![Alternative text](img/viewmode.png "Différents modes de vues dans Kepler.gl")
 
-*Quel canal visuel est utilisez ici pour représenter la population? Vous parait-il efficace et pourquoi?*
+*Quel canal visuel est utilisé ici pour représenter la population? Vous parait-il efficace et pourquoi?*
 
 *Que pouvez-vous en conclure sur l'utilisation de ce canal visuel?*
 
