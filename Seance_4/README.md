@@ -143,7 +143,7 @@ Dans le menu de gauche, dépliez le sous-menu correspondant à la couche créée
 
 #### Au moyen du jeu de données [suivant](data/IDF_points.geojson), ajoutez à la carte précédente des symboles proportionnels représentant la population par commune.
 
-*Sous quelle forme se présentent ce nouveau jeu de données? Que représente sa composante spatiale?*
+*Sous quelle forme se présente ce nouveau jeu de données? Que représente sa composante spatiale?*
 
 *Selon vous, pourquoi doit-on passer par ce nouveau jeu de données, et pourquoi?*
 
