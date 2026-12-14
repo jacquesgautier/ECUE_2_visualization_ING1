@@ -16,21 +16,21 @@ Téléchargez le jeu de données [suivant](data/deputes-active.csv), relatif aux
 
 Représentez les données selon le pourcentage de participation des députés aux scrutins de l'Assemblée, au moyen d'un beeswarm plot. 
 
-*Au moyen de quel canal visuel allez-vous représenter l'information ? *
+*Au moyen de quel canal visuel allez-vous représenter l'information ?*
 
 Au moyen de deux autres canaux visuels, ajoutez dans le même diagramme l'information sur l'ancienneté des députés, à travers le nombre de mandats.
 
-*Quelle structure pouvez-vous voir dans ce diagramme ? *
+*Quelle structure pouvez-vous voir dans ce diagramme ?*
 
-*La co-visualisation de ces deux informations (participation et nombre de mandats) au moyen des trois canaux visuels utilisés vous parait-elle la plus pertinente ? Pourquoi ? *
+*La co-visualisation de ces deux informations (participation et nombre de mandats) au moyen des trois canaux visuels utilisés vous parait-elle la plus pertinente ? Pourquoi ?*
 
 Représentez les mêmes informations dans un scatterplot (bubble chart dans Rawgraphs).
 
-*Cette représentation vous parait-elle adaptée ? Pourquoi ? *
+*Cette représentation vous parait-elle adaptée ? Pourquoi ?*
 
 Utilisez de nouveau un beeswarm plot, et cherchez un moyen d'utiliser le canal visuel que nous cherchions à exploiter avec le scatterplot.
 
-*Que pensez-vous de cette représentation ? Quelle opération sur les données vous semble nécessaire ? *
+*Que pensez-vous de cette représentation ? Quelle opération sur les données vous semble nécessaire ?*
 
 ### Visualiser une distribution statistique pour un jeu de données massif
 
@@ -38,15 +38,15 @@ Téléchargez le jeu de données [suivant](data/small_trains.csv), relatif aux l
 
 Représentez les données selon le nombre de trajets par ligne (*total_num_trip*) au moyen d'un beeswarm. 
 
-*Qu'obtenez-vous ? *
+*Qu'obtenez-vous ?*
 
 Représentez les données selon le nombre de trajets par ligne (*total_num_trip*) au moyen d'un boxplot. 
 
-*Que représente le diagramme obtenu ? Interprétez-le. *
+*Que représente le diagramme obtenu ? Interprétez-le.*
 
 Représentez les données selon le nombre de trajets par ligne (*total_num_trip*) au moyen d'un violin plot. 
 
-*Quelle différence voyez-vous au niveau de la distribution des données ? En lisant la description du violin plot, expliquez d'où vient cette différence. Explorez les paramètres du diagramme pour avoir une représentation plus fidèle à la distribution des données. *
+*Quelle différence voyez-vous au niveau de la distribution des données ? En lisant la description du violin plot, expliquez d'où vient cette différence. Explorez les paramètres du diagramme pour avoir une représentation plus fidèle à la distribution des données.*
 
 Essayez de représenter la distribution selon que la ligne soit nationale ou internationale.
 
@@ -56,21 +56,21 @@ Téléchargez le jeu de données [suivant](data/cars.csv), relatif à des caract
 
 Représentez les données en fonction de la consommation de carburant et de l'accélération du véhicule au moyen d'un beeswarm, en utilisant deux canaux visuels. 
 
-*Arrivez-vous à identifier une corrélation ? *
+*Arrivez-vous à identifier une corrélation ?*
 
 Représentez les mêmes données au moyen d'un scatterplot (bubble plot).
 
-*Arrivez-vous à identifier une corrélation ? Si oui, pourquoi l'identifiez-vous mieux, ou moins bien, que précédemment ? Qu'interprétez-vous ? *
+*Arrivez-vous à identifier une corrélation ? Si oui, pourquoi l'identifiez-vous mieux, ou moins bien, que précédemment ? Qu'interprétez-vous ?*
 
-*Pouvez-vous identifiez où sont localisés le plus d'individus du jeu de données ? *
+*Pouvez-vous identifiez où sont localisés le plus d'individus du jeu de données ?*
 
 Représentez les mêmes données au moyen d'un contour plot, et en utilisant un carroyage hexagonal.
 
-*Qu'interprétez-vous ? *
+*Qu'interprétez-vous ?*
 
-*Selon vous, pourquoi utilise-t ‘on un carroyage hexagonal ? *
+*Selon vous, pourquoi utilise-t ‘on un carroyage hexagonal ?*
 
-*Selon vous, quel serait l'avantage d'un carroyage à mailles carrées ? *
+*Selon vous, quel serait l'avantage d'un carroyage à mailles carrées ?*
 
 A l'aide d'un scatterplot ou d'un beeswarm plot, représentez les mêmes données, mais en y ajoutant les informations sur le poids du véhicule et son origine, au moyen de deux canaux visuels supplémentaires.
 
