@@ -211,9 +211,8 @@ A l'aide du menu à gauche:
 - Ajoutez une légende au moyen de menu de gauche. Au moyen du sous-menu "Eléments de la légende" dans le menu "Propriétés de l'objet" à droite, sélectionnez uniquement les éléments dont vous avez besoin dans la légende. Modifiez les étiquettes de chaque légende si besoin
 - Au moyen du menu de gauche, rajoutez titre, échelle, orientation, source des données, et hauteur.
 
-![Alternative text](img/interface_mise_en_mage.PNG "Menu de mise en page").
-
 Exportez la carte en PDF.
 
+![Alternative text](img/interface_mise_en_mage.PNG "Menu de mise en page").
 
 
