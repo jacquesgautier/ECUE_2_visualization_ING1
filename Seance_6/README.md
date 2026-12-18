@@ -62,7 +62,7 @@ Pour effectuer cette catégorisation groupe par groupe, nous utilisons une joint
 
 ### Jointure spatiale et agrégation.
 
-Définition Jointure spatiale.
+Une jointure spatiale consiste à associer les entités (et leurs attributs) de deux couches, en fonction de la position relative de leurs géométries plutôt que par rapport à un attribut servant de clé.
 
 Plusieurs outils de QGIS permettent de faire des jointures spatiales. Dans notre cas, nous utiliserons l'outil *joindre les attributs par localisation (résumé)*, qui permet de joindre à une entité d'une première couche, l'ensemble des entités d'une seconde couche respectant un prédicat (intersecte, à l'intérieur de, etc), et d'en faire un résumé statistique renseigné dans les attributs de la couche resultante. La couche résultante contient donc autant, ou moins, d'entités que la couche 1.
 
