@@ -145,7 +145,7 @@ Pour vous aidez à naviguer entre vos différentes couches, groupez les couches 
 
 *Quelles différences voyez-vous entre ces trois cartes, notamment entre la carte des arrondissements et celle des arrondissements alternatifs?*
 
-*A quoi est due cette différence? Comment se nomme le concept illustrant ce phénomène?*
+*A quoi sont dues ces différences? Comment se nomme le concept illustrant ce phénomène?*
 
 ## Représentation en carroyage
 
